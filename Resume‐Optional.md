@@ -9,7 +9,7 @@ _March 2022 – Present | Gurugram, India_
 - Built internal **A/B Experimentation JAR** using Spring annotations, enabling product teams to toggle features dynamically.  
 - Launched a **GraphQL aggregator service**, reducing frontend latency by 30% and minimizing overfetching.  
 - Modernized internal microservices to **Java 17**, Spring WebFlux, and gRPC stack, enhancing throughput and observability.  
-- Set up **Grafana, Kibana, and Datadog-based dashboards** to monitor SLOs and reduce MTTR by 40%.
+- Set up **Grafana, Kibana dashboards** to monitor SLOs and reduce MTTR by 40%.
 
 **Associate Technology L2 – Publicis Sapient**  
 _Jan 2021 – Mar 2022_  
