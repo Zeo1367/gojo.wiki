@@ -4,7 +4,7 @@
 _March 2022 – Present | Gurugram, India_  
 - Architected and launched the **Manage Card system**, processing millions of transactions/day using Kafka, Aerospike, and Spring Boot with REST APIs under 100ms latency.  
 - Designed **Delay Queue Engine** with SLA-based dynamic retries using Kafka & TTL buckets, achieving 99.9% timing accuracy for deferred processing.  
-- Delivered **end-to-end UPI flows** (payer/remitter/beneficiary) with fraud-check, idempotent retries, and CBS/NPCI integrations via gRPC.  
+- Delivered **end-to-end UPI flows** (payer/remitter/beneficiary) with fraud-check, idempotent retries, and CBS/NPCI integrations.  
 - Migrated legacy DL workflows to a **config-driven orchestrator**, reducing onboarding time by 50% and improving maintainability.  
 - Built internal **A/B Experimentation JAR** using Spring annotations, enabling product teams to toggle features dynamically.  
 - Launched a **GraphQL aggregator service**, reducing frontend latency by 30% and minimizing overfetching.  
