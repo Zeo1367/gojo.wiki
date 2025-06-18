@@ -1,7 +1,7 @@
 ⚙️ Tech Stack & Justification
 
-### Language: Java (Spring Boot) → 
-Strong type system, better perf, enterprise scale
+### Language: 
+Java (Spring Boot) → Strong type system, better perf, enterprise scale
 
 ### Alt: 
 Python (faster dev, but slower perf), Go (concurrent by design)
