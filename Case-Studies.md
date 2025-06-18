@@ -1,7 +1,9 @@
 ### Day | Topic | Source | Focus Area
 
 1 | URL Shortener | Grokking | Hashing, KGS, NoSQL scaling
+
 2 | Pastebin | Grokking | TTL, Storage, NoSQL
+
 3 | SQL-backed KV Store | Custom | Schema modeling, latency
 4 | Superfast KV Store | Custom | In-memory cache, writes
 5 | Faster Superfast KV Store | Custom | Write-heavy optimization
