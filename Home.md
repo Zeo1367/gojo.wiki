@@ -1,4 +1,5 @@
-### Scalability ### : Horizontal partitioning, sharding
+### Scalability: 
+Horizontal partitioning, sharding
 
 ### Availability: Multi-zone replica, no SPOF, fallback services
 
